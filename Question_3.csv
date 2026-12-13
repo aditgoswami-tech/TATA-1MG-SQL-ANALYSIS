@@ -1,0 +1,11 @@
+CITY_NAME,COUNT(MINUTES_TAKEN),PERCENT_OF_LATE_EXPRESS_ORDERS
+Pune,723,28.22
+Delhi,1612,8.13
+Gurugram,559,8.05
+Mumbai,1255,7.97
+Chennai,661,7.56
+Bengaluru,1499,7.47
+Hyderabad,826,7.02
+Noida,506,6.72
+Jaipur,489,6.54
+Kolkata,491,6.11
