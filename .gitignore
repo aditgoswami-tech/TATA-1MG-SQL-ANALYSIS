@@ -1,0 +1,12 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# MySQL exports / local credentials
+*.sql.gz
+.env
+*.pem
+
+# Editor files
+.vscode/
+.idea/
